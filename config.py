@@ -24,13 +24,17 @@ CURRENCIES = {
 
 # العملة المشفرة المستخدمة في واجهة المحاكاة
 CRYPTO_CURRENCIES = {
-    "USDT": "USDT (تجريبي)",
+    "USDT": "USDT - (تجريبي)",
+    "BTC:": "Bitcoin - (تجريبي)",
+    "ETH": "Ethereum - (تجريبي)",
 }
 
 # أسماء الشبكات للعرض التجريبي فقط
 NETWORKS = {
-    "network_1": "شبكة تجريبية 1",
-    "network_2": "شبكة تجريبية 2",
+    "TRC20": "TRC20 (تجريبية)",
+    "SOL": "Solana (تجريبية)",
+    "ERC20": "Ethereum ERC20 (تجريبية)",
+    "BEP20": "BNB Smart Chain BEP20 (تجريبية)",
 }
 
 # أسعار صرف وهمية للاختبار.
@@ -57,3 +61,11 @@ DEMO_ACCOUNTS = {
         "SAR": "DEMO-ADEN-004",
     },
 }
+
+DEMO_CRYPTO_PRICES_USD = {
+    "BTC": 90000.0,
+    "ETH": 3000.0,
+    "USDT": 1.0,
+}
+
+ADMIN_USERNAME = "YourAdminUsername"

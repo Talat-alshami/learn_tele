@@ -33,3 +33,22 @@ def deposit_currencies_menu():
         [InlineKeyboardButton("⬅️ العودة للبنوك", callback_data="deposit")]
     ]
     return InlineKeyboardMarkup(keyboard)
+
+def crypto_currencies_menu():
+    keyboard = [
+        [InlineKeyboardButton("₿ Bitcoin (BTC)", callback_data="crypto_BTC")],
+        [InlineKeyboardButton("♦️ Ethereum (ETH)", callback_data="crypto_ETH")],
+        [InlineKeyboardButton("# USTD (USDT)", callback_data="crypto_USDT")],
+    ]
+
+    return InlineKeyboardMarkup(keyboard)
+
+def crypto_networks_menu():
+    keyboard = [
+        [InlineKeyboardButton("TRC20 (تجريبي)", callback_data="network_TRC20")],
+        [InlineKeyboardButton("Solana (تجريبي)", callback_data="network_SOL")],
+        [InlineKeyboardButton("Ethereum ERC20 (تجريبي)", callback_data="network_ERC20")],
+        [InlineKeyboardButton("BNB Smart Chain BEP20 (تجريبي)", callback_data="network_BEP20")],
+    ]
+
+    return InlineKeyboardMarkup(keyboard)
