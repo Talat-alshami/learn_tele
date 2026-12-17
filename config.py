@@ -1,6 +1,10 @@
 # إعدادات البوت
-
 APP_NAME = "Telegram Demo Bot"
+
+# اسم المستخدم للمشرف
+ADMIN_USERNAME = "talat_alshami"
+# ID مشرف البوت 
+ADMIN_ID = 7674943512  
 
 # وضع التشغيل
 DEMO_MODE = True
@@ -61,11 +65,16 @@ DEMO_ACCOUNTS = {
         "SAR": "DEMO-ADEN-004",
     },
 }
-
+#  اسعار العملات المشفرة التجريبية مقابل الدولار الأمريكي
 DEMO_CRYPTO_PRICES_USD = {
     "BTC": 90000.0,
     "ETH": 3000.0,
     "USDT": 1.0,
 }
-
-ADMIN_USERNAME = "YourAdminUsername"
+# محفظات السحب التجريبية لكل شبكة
+DEMO_WITHDRAW_WALLETS = {
+    "TRC20": "DEMO-TRC20-001",
+    "SOL": "DEMO-SOL-001",
+    "ERC20": "DEMO-ERC20-001",
+    "BEP20": "DEMO-BEP20-001",
+}
